@@ -1,34 +1,16 @@
 <img src="./player.svg" width="100%" alt="Hello There!! Come chat with me about coding, physics or music. A red music player and a mug of cocoa on a windowsill on a snowy Christmas night, playing: Working on building my own mini GPT, by Maverick0605.">
  
-### Now playing
+🎓 Studying Computer Science at **Punjab Engineering College, Chandigarh**
  
-**Working on building my own mini GPT**<br>
-From scratch, learning with Karpathy's *Zero to Hero*.
+🧠 Currently on a mission to **build my mini GPT from scratch**
  
-<img src="./divider.svg" width="100%" alt="">
+💬 Come chat with me about coding, physics or music
  
-### Up next
+[![Instagram](https://img.shields.io/badge/@pr0jectgarage-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/pr0jectgarage/)
  
-| | Track | The idea |
-|:-:|:--|:--|
-| 1 | **Compile-as-you-type Python** | A JIT for a small subset of Python, so your code is already native when you press run |
-| 2 | **Editable archives** | A compressed format where changing one word only recompresses that one chunk |
-| 3 | **Parallel apt** | Runs installs that don't conflict, instead of making you wait for the lock |
+### What I work with
  
-### On repeat
- 
-Bootloaders and UEFI, how programming languages work, and anything close to the hardware.
- 
-### Gear
- 
-**Code** Python, C++, Linux<br>
-**Hardware** Raspberry Pi 4, Arduino Nano<br>
-**Ears** BLON BL-03, Juzear Defiant, iBasso DC03 Pro
- 
-<img src="./divider.svg" width="100%" alt="">
- 
-<p align="center">
-  Got a project, a physics question or a song I should hear?<br>
-  <a href="https://www.instagram.com/pr0jectgarage/"><b>Say hi on Instagram</b></a>
-</p>
+![Python](https://img.shields.io/badge/Python-14231f?style=for-the-badge&logo=python&logoColor=ffb84d)
+![C++](https://img.shields.io/badge/C++-14231f?style=for-the-badge&logo=cplusplus&logoColor=6fd6c3)
+![Linux](https://img.shields.io/badge/Linux-14231f?style=for-the-badge&logo=linux&logoColor=ff8f7a)
  
