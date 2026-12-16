@@ -1,16 +1,16 @@
-## Hi there 👋
 
-<!--
-**Maverick0605/Maverick0605** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="./header.svg" alt="Hello there!! Come chat with me about coding, physics or music" width="100%">
+ 
+🎓 Studying Computer Science at **Punjab Engineering College, Chandigarh**
+ 
+🧠 Currently on a mission to **build my mini GPT from scratch**
+ 
+💬 Come chat with me about coding, physics or music
+ 
+[![Instagram](https://img.shields.io/badge/@pr0jectgarage-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/pr0jectgarage/)
+ 
+### What I work with
+ 
+![Python](https://img.shields.io/badge/Python-14231f?style=for-the-badge&logo=python&logoColor=ffb84d)
+![C++](https://img.shields.io/badge/C++-14231f?style=for-the-badge&logo=cplusplus&logoColor=6fd6c3)
+![Linux](https://img.shields.io/badge/Linux-14231f?style=for-the-badge&logo=linux&logoColor=ff8f7a)
